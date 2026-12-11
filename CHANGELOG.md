@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.88](https://github.com/brickhouse-tech/cft-utils/compare/v0.1.87...v0.1.88) (2026-12-11)
+
 ## [0.1.87](https://github.com/brickhouse-tech/cft-utils/compare/v0.1.86...v0.1.87) (2026-12-07)
 
 ## [0.1.86](https://github.com/brickhouse-tech/cft-utils/compare/v0.1.85...v0.1.86) (2026-12-05)
