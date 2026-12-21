@@ -36,6 +36,9 @@
     "test": "vitest run",
     "unused:dependencies": "depcheck --ignore-bin-package --ignores @znemz/skip-npm-task,sort-package-json"
   },
+  "overrides": {
+    "minimatch@>=7.0.0 <11.0.8": "^11.0.8"
+  },
   "dependencies": {
     "debug-fabulous": "2.0.145",
     "glob": "15.0.8"
