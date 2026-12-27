@@ -17,5 +17,5 @@ jobs:
     needs: [tests]
     uses: brickhouse-tech/.github/.github/workflows/release.yml@main
     with:
-      node-version: '22.x'
+      node-version: '26.x'
     secrets: inherit
