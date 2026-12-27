@@ -1,6 +1,6 @@
 {
   "name": "@znemz/cft-utils",
-  "version": "0.1.91",
+  "version": "0.1.92",
   "description": "AWS CFT Utilities to fill the gaps for Cloud Formation",
   "keywords": [
     "cft",
