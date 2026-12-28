@@ -40,8 +40,8 @@
     "minimatch@>=7.0.0 <11.0.8": "^11.0.8"
   },
   "dependencies": {
-    "debug-fabulous": "2.0.145",
-    "glob": "15.0.8"
+    "debug-fabulous": "2.0.149",
+    "glob": "15.0.12"
   },
   "devDependencies": {
     "@commitlint/cli": "^21",
@@ -57,7 +57,7 @@
     "eslint-plugin-prettier": "5",
     "globals": "^17",
     "prettier": "3",
-    "sort-package-json": "4.1",
+    "sort-package-json": "4.2",
     "vitest": "^5"
   },
   "engines": {
